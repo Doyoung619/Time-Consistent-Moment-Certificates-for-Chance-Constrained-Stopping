@@ -1,6 +1,6 @@
-﻿# CCM MapleStory Benchmark
+﻿# Benchmark
 
-This repository runs a MapleStory-like 1D stochastic enhancement benchmark with four online policies:
+This repository runs a 1D stochastic enhancement benchmark with four online policies:
 - `naive`
 - `cantelli`
 - `var`
